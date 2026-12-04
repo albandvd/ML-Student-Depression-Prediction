@@ -17,10 +17,10 @@
     "random_state": 42
   },
   "training": {
-    "epochs_run": 25,
-    "train_time_seconds": 2.08,
-    "final_train_loss": 0.34789993965015026,
-    "input_features": 67,
+    "epochs_run": 27,
+    "train_time_seconds": 2.19,
+    "final_train_loss": 0.34757916344945106,
+    "input_features": 66,
     "n_train_rows": 19509
   },
   "majority_class_baseline": {
@@ -35,14 +35,14 @@
   },
   "mlp_metrics": {
     "val": {
-      "accuracy": 0.8389952153110047,
-      "macro_f1": 0.8324691701740883,
-      "roc_auc": 0.9132465404997072
+      "accuracy": 0.8392344497607656,
+      "macro_f1": 0.8329620665663671,
+      "roc_auc": 0.9130510845096057
     },
     "test": {
-      "accuracy": 0.8548194211911027,
-      "macro_f1": 0.8494159995400361,
-      "roc_auc": 0.9239704416550222
+      "accuracy": 0.8543410667304473,
+      "macro_f1": 0.8493637373506647,
+      "roc_auc": 0.9223132044083028
     }
   }
 }
