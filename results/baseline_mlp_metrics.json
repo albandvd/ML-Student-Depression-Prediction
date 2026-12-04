@@ -2,14 +2,14 @@
   "model": "MLPClassifier (scikit-learn)",
   "config": {
     "hidden_layer_sizes": [
-      32,
-      16
+      16,
+      8
     ],
     "activation": "relu",
     "solver": "adam",
-    "alpha": 0.0001,
-    "batch_size": 32,
-    "learning_rate_init": 0.001,
+    "alpha": 0.01,
+    "batch_size": 64,
+    "learning_rate_init": 0.0001,
     "max_iter": 300,
     "early_stopping": true,
     "validation_fraction": 0.1,
@@ -17,9 +17,9 @@
     "random_state": 42
   },
   "training": {
-    "epochs_run": 24,
-    "train_time_seconds": 4.86,
-    "final_train_loss": 0.30568627180870384,
+    "epochs_run": 25,
+    "train_time_seconds": 1.71,
+    "final_train_loss": 0.34789993965015026,
     "input_features": 67,
     "n_train_rows": 19509
   },
@@ -35,14 +35,14 @@
   },
   "mlp_metrics": {
     "val": {
-      "accuracy": 0.837799043062201,
-      "macro_f1": 0.8315030807032965,
-      "roc_auc": 0.9130619300772111
+      "accuracy": 0.8389952153110047,
+      "macro_f1": 0.8324691701740883,
+      "roc_auc": 0.9132465404997072
     },
     "test": {
-      "accuracy": 0.8521884716574982,
-      "macro_f1": 0.8472060589202031,
-      "roc_auc": 0.9225481348128215
+      "accuracy": 0.8548194211911027,
+      "macro_f1": 0.8494159995400361,
+      "roc_auc": 0.9239704416550222
     }
   }
 }
