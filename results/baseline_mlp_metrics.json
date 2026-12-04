@@ -1,0 +1,48 @@
+{
+  "model": "MLPClassifier (scikit-learn)",
+  "config": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.0001,
+    "batch_size": 32,
+    "learning_rate_init": 0.001,
+    "max_iter": 300,
+    "early_stopping": true,
+    "validation_fraction": 0.1,
+    "n_iter_no_change": 15,
+    "random_state": 42
+  },
+  "training": {
+    "epochs_run": 24,
+    "train_time_seconds": 4.86,
+    "final_train_loss": 0.30568627180870384,
+    "input_features": 67,
+    "n_train_rows": 19509
+  },
+  "majority_class_baseline": {
+    "val": {
+      "accuracy": 0.5851674641148326,
+      "macro_f1": 0.36915182613945063
+    },
+    "test": {
+      "accuracy": 0.5850275053814877,
+      "macro_f1": 0.3690961219254565
+    }
+  },
+  "mlp_metrics": {
+    "val": {
+      "accuracy": 0.837799043062201,
+      "macro_f1": 0.8315030807032965,
+      "roc_auc": 0.9130619300772111
+    },
+    "test": {
+      "accuracy": 0.8521884716574982,
+      "macro_f1": 0.8472060589202031,
+      "roc_auc": 0.9225481348128215
+    }
+  }
+}
