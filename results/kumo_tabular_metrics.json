@@ -1,0 +1,26 @@
+{
+  "model": "nvidia/Kumo-Tabular (sdm.models.KumoTabular)",
+  "mode": "in-context (no gradient training)",
+  "config": {
+    "task": "classification",
+    "num_estimators": 8,
+    "n_context_rows": 19530,
+    "device": "cpu"
+  },
+  "timing": {
+    "val_inference_seconds": 1483.61,
+    "test_inference_seconds": 1554.43
+  },
+  "metrics": {
+    "val": {
+      "accuracy": 0.8528076463560335,
+      "macro_f1": 0.8472683478705156,
+      "roc_auc": 0.9276245368464389
+    },
+    "test": {
+      "accuracy": 0.849976110845676,
+      "macro_f1": 0.8439590590845372,
+      "roc_auc": 0.9209702091835715
+    }
+  }
+}
