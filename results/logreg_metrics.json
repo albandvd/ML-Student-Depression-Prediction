@@ -1,0 +1,33 @@
+{
+  "model": "LogisticRegression (scikit-learn)",
+  "config": {
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "training": {
+    "train_time_seconds": 0.21,
+    "n_iter": 20,
+    "input_features": 66,
+    "n_train_rows": 19509
+  },
+  "metrics": {
+    "val": {
+      "accuracy": 0.8416267942583732,
+      "macro_f1": 0.8352880952380952,
+      "roc_auc": 0.9164292430453976
+    },
+    "test": {
+      "accuracy": 0.8533843578091366,
+      "macro_f1": 0.8481814463425896,
+      "roc_auc": 0.9255826721742962
+    }
+  },
+  "class_weight_balanced_test_metrics": {
+    "accuracy": 0.8526668261181536,
+    "macro_f1": 0.8491656101507983,
+    "roc_auc": 0.9255819652623468
+  }
+}
