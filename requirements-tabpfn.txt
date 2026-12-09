@@ -1,0 +1,9 @@
+# Notebook 04 only, in a separate Python 3.12 environment
+tabpfn==0.1.11
+torch==2.2.2
+numpy<2
+pandas
+scikit-learn
+matplotlib
+seaborn
+ipykernel
