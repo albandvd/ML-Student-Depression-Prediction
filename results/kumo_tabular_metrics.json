@@ -8,19 +8,19 @@
     "device": "cpu"
   },
   "timing": {
-    "val_inference_seconds": 1483.61,
-    "test_inference_seconds": 1554.43
+    "val_inference_seconds": 2155.76,
+    "test_inference_seconds": 2153.87
   },
   "metrics": {
     "val": {
-      "accuracy": 0.8528076463560335,
-      "macro_f1": 0.8472683478705156,
-      "roc_auc": 0.9276245368464389
+      "accuracy": 0.8535244922341697,
+      "macro_f1": 0.8480265137353753,
+      "roc_auc": 0.9279792977709814
     },
     "test": {
       "accuracy": 0.849976110845676,
       "macro_f1": 0.8439590590845372,
-      "roc_auc": 0.9209702091835715
+      "roc_auc": 0.9209297622448992
     }
   }
 }

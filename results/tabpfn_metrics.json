@@ -14,19 +14,19 @@
   },
   "timing": {
     "fit_seconds": 0.0,
-    "val_inference_seconds": 34.02,
-    "test_inference_seconds": 23.22
+    "val_inference_seconds": 3.92,
+    "test_inference_seconds": 3.88
   },
   "metrics": {
     "val": {
       "accuracy": 0.8470728793309439,
       "macro_f1": 0.8410445103857567,
-      "roc_auc": 0.9217488678468504
+      "roc_auc": 0.9217496912309592
     },
     "test": {
       "accuracy": 0.8444816053511706,
       "macro_f1": 0.8385093167701863,
-      "roc_auc": 0.9147228032550381
+      "roc_auc": 0.9147239790381388
     }
   }
 }

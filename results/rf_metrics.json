@@ -8,37 +8,37 @@
     "random_state": 42
   },
   "training": {
-    "train_time_seconds": 2.67,
+    "train_time_seconds": 0.74,
     "input_features": 66,
     "n_train_rows": 19509
   },
   "metrics": {
     "val": {
-      "accuracy": 0.8327751196172248,
-      "macro_f1": 0.8258247678489197,
-      "roc_auc": 0.9113386636940379
+      "accuracy": 0.8366028708133971,
+      "macro_f1": 0.8298116115033077,
+      "roc_auc": 0.9113247530747183
     },
     "test": {
-      "accuracy": 0.8552977756517579,
-      "macro_f1": 0.8498271516603848,
-      "roc_auc": 0.9219392479870683
+      "accuracy": 0.8541018895001196,
+      "macro_f1": 0.8486290010123014,
+      "roc_auc": 0.9217264674902976
     }
   },
   "class_weight_balanced_test_metrics": {
-    "accuracy": 0.8533843578091366,
-    "macro_f1": 0.8495437240237289,
-    "roc_auc": 0.9221056079324946
+    "accuracy": 0.8543410667304473,
+    "macro_f1": 0.8505489016537631,
+    "roc_auc": 0.9223681079030399
   },
   "top_feature_importances": {
-    "Academic Pressure": 0.17311638504891672,
-    "Have you ever had suicidal thoughts ?_Yes": 0.16248991250116468,
-    "Have you ever had suicidal thoughts ?_No": 0.15486173839583822,
-    "Financial Stress": 0.0943035644103361,
-    "Age": 0.06571001609279573,
-    "Work/Study Hours": 0.05417855369335925,
-    "CGPA": 0.052433835860061465,
-    "Study Satisfaction": 0.035014714341365265,
-    "Sleep Duration_ord": 0.023454332648829346,
-    "Dietary Habits_Unhealthy": 0.018761559874554527
+    "Academic Pressure": 0.17159954672000072,
+    "Have you ever had suicidal thoughts ?_Yes": 0.15974548916554418,
+    "Have you ever had suicidal thoughts ?_No": 0.15918744668937365,
+    "Financial Stress": 0.09414115241139297,
+    "Age": 0.0657543286967304,
+    "Work/Study Hours": 0.054015866307899396,
+    "CGPA": 0.05279270189214243,
+    "Study Satisfaction": 0.035406720746315755,
+    "Sleep Duration_ord": 0.023375811862409186,
+    "Dietary Habits_Unhealthy": 0.018679220619638448
   }
 }

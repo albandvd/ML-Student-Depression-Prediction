@@ -8,7 +8,7 @@
     "random_state": 42
   },
   "training": {
-    "train_time_seconds": 0.21,
+    "train_time_seconds": 0.05,
     "n_iter": 20,
     "input_features": 66,
     "n_train_rows": 19509
