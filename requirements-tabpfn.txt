@@ -3,7 +3,7 @@ tabpfn==0.1.11
 torch==2.2.2
 numpy<2
 pandas
-scikit-learn
+scikit-learn<1.6
 matplotlib
 seaborn
 ipykernel
