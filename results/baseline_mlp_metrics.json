@@ -20,7 +20,7 @@
   "training": {
     "epochs_run": 34,
     "best_epoch": 18,
-    "train_time_seconds": 3.53,
+    "train_time_seconds": 3.61,
     "final_train_loss": 0.3484995817116988,
     "input_features": 66,
     "n_train_rows": 19509

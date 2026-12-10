@@ -4,23 +4,23 @@
   "config": {
     "task": "classification",
     "num_estimators": 8,
-    "n_context_rows": 19530,
+    "n_context_rows": 19509,
     "device": "cpu"
   },
   "timing": {
-    "val_inference_seconds": 2155.76,
-    "test_inference_seconds": 2153.87
+    "val_inference_seconds": 1933.66,
+    "test_inference_seconds": 1901.97
   },
   "metrics": {
     "val": {
-      "accuracy": 0.8535244922341697,
-      "macro_f1": 0.8480265137353753,
-      "roc_auc": 0.9279792977709814
+      "accuracy": 0.8447368421052631,
+      "macro_f1": 0.8384435236894253,
+      "roc_auc": 0.9187086984281472
     },
     "test": {
-      "accuracy": 0.849976110845676,
-      "macro_f1": 0.8439590590845372,
-      "roc_auc": 0.9209297622448992
+      "accuracy": 0.8564936618033964,
+      "macro_f1": 0.8514418772118496,
+      "roc_auc": 0.9267468383363062
     }
   }
 }
